@@ -1,3 +1,4 @@
+# importing the chat function and ChatResponse class from the ollama module
 from ollama import chat
 from ollama import ChatResponse
 
