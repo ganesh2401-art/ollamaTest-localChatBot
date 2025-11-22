@@ -1,0 +1,7 @@
+streamlit
+gtts
+Pillow
+requests
+numpy
+opencv-python
+ollama

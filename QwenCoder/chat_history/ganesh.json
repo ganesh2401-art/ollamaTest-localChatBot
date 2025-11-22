@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "write a code to add 2 numbers in python"
+  },
+  {
+    "role": "assistant",
+    "content": "\ud83d\udd27 [Bot is considering the following context]:\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python program to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\npython\n\ud83d\udd27 [Bot has no relevant memory]: python\n\nwrite a python program to add 2 numbers\n\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python program to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\npython\n\ud83d\udd27 [Bot has no relevant memory]: python\n\nwrite a python program to add 2 numbers\n\nwrite a python code to add 2 numbers\n\ngenerate the code\n\nwrite a code to add 2 numbers in python"
+  },
+  {
+    "role": "user",
+    "content": "write a code to add 2 numbers in python"
+  },
+  {
+    "role": "assistant",
+    "content": "\ud83d\udd27 [Bot is considering the following context]:\nwrite a code to add 2 numbers in python\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python program to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\npython\n\ud83d\udd27 [Bot has no relevant memory]: python\n\nwrite a python program to add 2 numbers\n\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python code to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\nwrite a python program to add 2 numbers\n\ud83d\udd27 [Bot is considering the following context]:\npython\n\ud83d\udd27 [Bot has no relevant memory]: python\n\nwrite a python program to add 2 numbers\n\nwrite a python code to add 2 numbers\n\ngenerate the code\n\nwrite a code to add 2 numbers in python\n\nwrite a code to add 2 numbers in python"
+  }
+]
